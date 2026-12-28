@@ -26,15 +26,14 @@ your task ─▶ facts ─▶ proposals ─▶ "ok" or "1a" ─▶ the plan
    A: two hours before: too late to refill           1 and your own words
 ```
 
-- **Proposals, not questions:** each has a reason and alternatives with their cost, and a picture when it has a shape.
-- **Few decisions reach you:** what your users would notice, or what is hard to undo. `show` lists the rest.
+- **[Proposals](docs/replies.md), not questions:** each has a reason and alternatives with their cost, and a picture when it has a shape.
+- **[Few decisions](docs/who-decides.md) reach you:** what your users would notice, or what is hard to undo. `show` lists the rest.
 - **It knows your project:** `/b1tplan setup` writes a [file](docs/project-file.md) with its users, decisions and sources.
-- **Planning changes nothing:** it reads, plans and stops.
+- **Planning changes nothing:** it [reads, plans and stops](docs/flow.md).
+
+## Quick install
 
 ```
-npx skills add alxb1t/b1tplan
+npx skills add alxb1t/b1tplan        # for this project
+npx skills add alxb1t/b1tplan -g     # for all your projects
 ```
-
-Run it in your project, or with `-g` for all of them, then `/b1tplan <your task>`. Update: `npx skills update b1tplan`.
-Read on: [flow](docs/flow.md) · [who decides](docs/who-decides.md) · [rounds](docs/rounds.md) ·
-[replies](docs/replies.md) · [project file](docs/project-file.md) · [setup](docs/setup.md) · [sources](docs/sources.md) · [license](LICENSE)
