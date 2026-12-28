@@ -15,13 +15,10 @@ where are the facts?         Sources  ─▶ the facts
 | Settled | a decision log | an API policy | runbooks |
 | Sources | traces, issues | issues, usage | the host's state, metrics |
 
-To add one, copy the [template](../skills/b1tplan/assets/project.md), fill it in and commit it:
+**`/b1tplan setup` makes it**: the agent drafts the answers, you correct them, and it [writes the file](setup.md).
 
-```
-mkdir -p .b1tplan && cp ~/.claude/skills/b1tplan/assets/project.md .b1tplan/
-```
-
-- **It is optional, and so is each section.** Start with one line. Round 1 names the file and what it lacks, or says
+- **It is optional, and so is each section.** You can also fill in the
+  [template](../skills/b1tplan/assets/project.md) by hand. Round 1 names the file and what it lacks, or says
   "no project file".
 - **What is settled is not proposed again.**
 - **A section may be one line** that names a document you already have.

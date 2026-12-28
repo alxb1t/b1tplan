@@ -24,7 +24,7 @@ a question ─▶ who holds it? ─▶ "read with" ─▶ a fact
 
 - **Sources are read, never written.** A "read with" that would change something is not run. That is a rule the agent
   follows, not a lock, so give it read-only access where you can.
-- **Check that a read only reads.** A "status" command may also tidy up.
+- **Check that a read only reads.** A "status" command may also tidy up. [Setup](setup.md) checks it, then tries it.
 - **Several ways to read one source** are listed best first.
-- **No secrets, no addresses**: write the name of a key or a variable, never its value.
+- **No secrets, no private addresses**: write the name of a key or a variable, never its value.
 - **A private source stays out of the file.** Name it in the task.

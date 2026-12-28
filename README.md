@@ -28,13 +28,13 @@ your task ─▶ facts ─▶ proposals ─▶ "ok" or "1a" ─▶ the plan
 
 - **Proposals, not questions:** each has a reason and alternatives with their cost, and a picture when it has a shape.
 - **Few decisions reach you:** what your users would notice, or what is hard to undo. `show` lists the rest.
-- **It knows your project:** one [file](docs/project-file.md) says who it is for, what is decided, where the facts are.
-- **It changes nothing:** it reads, plans and stops.
+- **It knows your project:** `/b1tplan setup` writes a [file](docs/project-file.md) with its users, decisions and sources.
+- **Planning changes nothing:** it reads, plans and stops.
 
 ```
-git clone https://github.com/alxb1t/b1tplan && ln -s "$PWD/b1tplan/skills/b1tplan" ~/.claude/skills/b1tplan
+npx skills add alxb1t/b1tplan
 ```
 
-Then `/b1tplan <your task>`. For another agent, link the folder into its [skills](https://agentskills.io) folder.
+Run it in your project, or with `-g` for all of them, then `/b1tplan <your task>`. Update: `npx skills update b1tplan`.
 Read on: [flow](docs/flow.md) · [who decides](docs/who-decides.md) · [rounds](docs/rounds.md) ·
-[replies](docs/replies.md) · [project file](docs/project-file.md) · [sources](docs/sources.md) · [license](LICENSE)
+[replies](docs/replies.md) · [project file](docs/project-file.md) · [setup](docs/setup.md) · [sources](docs/sources.md) · [license](LICENSE)

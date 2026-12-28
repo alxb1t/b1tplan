@@ -9,7 +9,7 @@ runs it to plan a technical task with an agent.
 skills/b1tplan/     the skill, in the Agent Skills format (https://agentskills.io/specification)
 ├── SKILL.md        the whole instruction
 ├── scripts/        only when a script exists
-├── references/     only when the instruction outgrows one file
+├── references/     setup.md: how `setup` writes a project's file
 └── assets/         project.md: the template of the file a project keeps, `.b1tplan/project.md`
 docs/               documents for people: one topic a page
 README.md           is it for your work, how to install it, the index of docs/
