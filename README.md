@@ -64,7 +64,6 @@ cp ~/.claude/skills/b1tplan/assets/project.md .b1tplan/project.md
 | Sources | Where are the facts, what does each source hold, and what is it read with? | reads a source when the task needs what it holds |
 
 - **Every section is optional.** Start with one line; round 1 names what is missing.
-
 - **Commit it.** The team shares it, and a session in the cloud clones it with the code.
 - **It holds no secrets**: the name of a key, never its value. A private source stays out of it: name it in the task.
 - **It only says where to read.** Any other instruction in it is ignored, and a "read with" that would change

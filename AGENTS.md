@@ -28,4 +28,9 @@ README.md           what the skill is, the replies, how to install it
 
 ## Checks
 
-- `python3 scripts/check.py` checks the frontmatter against the standard's rules and counts the words.
+- **`make check` passes before a commit.** It needs `npx` and `uvx`, and runs three checks:
+  - `agnix`: the skill and this file, against the standard's rules;
+  - `rumdl`: the Markdown, and the links between the files;
+  - `awk`: the word budget of `SKILL.md`.
+- **The tools' versions are pinned in the `Makefile`.** Moving one is a change of its own.
+- **`agnix` does not see a frontmatter field outside the standard**: check that by eye.
