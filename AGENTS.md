@@ -10,7 +10,7 @@ skills/b1tplan/     the skill, in the Agent Skills format (https://agentskills.i
 ├── SKILL.md        the whole instruction
 ├── scripts/        only when a script exists
 ├── references/     only when the instruction outgrows one file
-└── assets/         only when there is a static file to ship
+└── assets/         project.md: the template of the file a project keeps, `.b1tplan/project.md`
 docs/               documents for people, with their diagrams
 README.md           what the skill is, the replies, how to install it
 ```
