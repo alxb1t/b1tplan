@@ -22,6 +22,7 @@ README.md           is it for your work, how to install it, the index of docs/
 - **The skill stands alone.** It names no project, no tool of one host and no other skill.
 - **The format is the standard's.** `name` matches the folder; the frontmatter holds only fields of the standard.
 - **A change to the skill moves `metadata.version`** and says in its commit what a person will see differently.
+- **That commit on `main` gets the tag**, `v` and the version. A tag never moves: a fix is a new version.
 - **The README and `docs/` say what `SKILL.md` says**, the reply table in `docs/replies.md` too. Change them in the
   same commit.
 - **A page is one screen**: at most 40 lines, one topic, in one shape: a line, a picture, a table, bullets.

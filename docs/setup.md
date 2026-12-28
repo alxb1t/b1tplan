@@ -29,3 +29,4 @@ tools and MCP ───┘                                  └────┘ y
 - **Each source is tried once**, after a check that it only reads. The screen says `tried`, `no key here` or why not.
 - **A connection only you have is marked**: teammates and cloud sessions lack it.
 - **A plan tells you when the file is stale**: it names the dead path or command in one line.
+- **To pin a version of the skill**, install it by its tag: `npx skills add alxb1t/b1tplan@v0.3.0`.
