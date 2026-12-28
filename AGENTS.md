@@ -12,6 +12,8 @@ skills/b1tplan/     the skill, in the Agent Skills format (https://agentskills.i
 ├── references/     setup.md: how `setup` writes a project's file
 └── assets/         project.md: the template of the file a project keeps, `.b1tplan/project.md`
 docs/               documents for people: one topic a page
+├── demo/           the todo list that the README's GIF plans for
+└── gif/            the GIF: a real session, recorded again when a round looks different
 README.md           is it for your work, and how to install it
 ```
 

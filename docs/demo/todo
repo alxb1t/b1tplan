@@ -1,0 +1,50 @@
+#!/usr/bin/env python3
+"""A todo list for the terminal. The tasks are lines in tasks.txt, beside this file."""
+
+import sys
+from pathlib import Path
+
+FILE = Path(__file__).with_name("tasks.txt")
+OPEN, DONE = "[ ] ", "[x] "
+
+USAGE = """\
+todo                 show the list
+todo add "buy milk"  add a task
+todo done 2          tick task 2 off
+todo clean           remove the tasks that are done"""
+
+
+def load():
+    return FILE.read_text().splitlines() if FILE.exists() else []
+
+
+def save(tasks):
+    FILE.write_text("".join(task + "\n" for task in tasks))
+
+
+def show(tasks):
+    for number, task in enumerate(tasks, 1):
+        print(f"{number:2} {task}")
+
+
+def main(args):
+    tasks = load()
+    match args:
+        case []:
+            pass
+        case ["add", text] if text.strip():
+            tasks.append(OPEN + " ".join(text.split()))
+        case ["done", number] if number.isdecimal() and 0 < int(number) <= len(tasks):
+            task = tasks[int(number) - 1]
+            tasks[int(number) - 1] = DONE + task.removeprefix(OPEN).removeprefix(DONE)
+        case ["clean"]:
+            tasks = [task for task in tasks if not task.startswith(DONE)]
+        case _:
+            sys.exit(USAGE)
+    if args:
+        save(tasks)
+    show(tasks)
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])

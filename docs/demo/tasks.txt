@@ -1,0 +1,5 @@
+[ ] buy milk
+[ ] send the invoice by friday
+[x] book the dentist
+[ ] pay rent by the 5th
+[ ] fix the bike
