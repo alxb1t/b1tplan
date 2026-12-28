@@ -11,8 +11,8 @@ skills/b1tplan/     the skill, in the Agent Skills format (https://agentskills.i
 ├── scripts/        only when a script exists
 ├── references/     only when the instruction outgrows one file
 └── assets/         project.md: the template of the file a project keeps, `.b1tplan/project.md`
-docs/               documents for people, with their diagrams
-README.md           what the skill is, the replies, how to install it
+docs/               documents for people: one topic a page
+README.md           is it for your work, how to install it, the index of docs/
 ```
 
 ## Rules
@@ -22,15 +22,16 @@ README.md           what the skill is, the replies, how to install it
 - **The skill stands alone.** It names no project, no tool of one host and no other skill.
 - **The format is the standard's.** `name` matches the folder; the frontmatter holds only fields of the standard.
 - **A change to the skill moves `metadata.version`** and says in its commit what a person will see differently.
-- **The README's reply table and `docs/` say what `SKILL.md` says.** Change them in the same commit.
-- **A diagram is drawn in Excalidraw** and kept in `docs/diagrams/` as `<name>.excalidraw.svg`, exported with the
-  scene embedded: the one file is both the picture and its source.
+- **The README and `docs/` say what `SKILL.md` says**, the reply table in `docs/replies.md` too. Change them in the
+  same commit.
+- **A page is one screen**: at most 40 lines, one topic, in one shape: a line, a picture, a table, bullets.
+- **A diagram is ASCII**, at most 76 columns.
 
 ## Checks
 
-- **`make check` passes before a commit.** It needs `npx` and `uvx`, and runs three checks:
+- **`make check` passes before a commit.** It needs `npx` and `uvx`, and runs four checks:
   - `agnix`: the skill and this file, against the standard's rules;
   - `rumdl`: the Markdown, and the links between the files;
-  - `awk`: the word budget of `SKILL.md`.
+  - `awk`: the word budget of `SKILL.md`, and the lines of each page.
 - **The tools' versions are pinned in the `Makefile`.** Moving one is a change of its own.
 - **`agnix` does not see a frontmatter field outside the standard**: check that by eye.
