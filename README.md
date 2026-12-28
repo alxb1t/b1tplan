@@ -32,7 +32,7 @@ your task ─▶ facts ─▶ proposals ─▶ "ok" or "1a" ─▶ the plan
 - **It changes nothing:** it reads, plans and stops.
 
 ```
-git clone <this repository> b1tplan && ln -s "$PWD/b1tplan/skills/b1tplan" ~/.claude/skills/b1tplan
+git clone https://github.com/alxb1t/b1tplan && ln -s "$PWD/b1tplan/skills/b1tplan" ~/.claude/skills/b1tplan
 ```
 
 Then `/b1tplan <your task>`. For another agent, link the folder into its [skills](https://agentskills.io) folder.
