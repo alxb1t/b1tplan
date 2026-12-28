@@ -20,6 +20,8 @@ your task ─▶ facts ─▶ proposals ─▶ "ok" or "1a" ─▶ the plan
 
 ![A terminal: b1tplan shows three proposals for due dates in a todo list, the answer 2a changes the plan, ok closes it](docs/gif/demo.gif)
 
+**[Step through it at your own pace](https://alxb1t.github.io/b1tplan/)**, one slide at a time.
+
 - **[Proposals](docs/replies.md), not questions:** each has a reason and alternatives with their cost, and a picture when it has a shape.
 - **[Few decisions](docs/who-decides.md) reach you:** what your users would notice, or what is hard to undo. `show` lists the rest.
 - **It knows your project:** `/b1tplan setup` writes a [file](docs/project-file.md) with its users, decisions and sources.
