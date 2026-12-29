@@ -3,6 +3,13 @@
 **See each choice before you make it.** b1tplan plans a task with your coding agent. You say what is made and why. The
 agent finds the facts and draws the solutions, and you pick.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/choice-dark.png">
+  <img src="docs/diagrams/choice-light.png" alt="You ask for due dates in a todo list. The agent draws two solutions side by side: 2, late tasks first, and 2a, keep my order. You answer 2a.">
+</picture>
+
+**In your terminal** the same choice is plain text:
+
 ```
 2. Dated tasks go to the top, and late ones say so
    now    1 [ ] buy milk
@@ -32,8 +39,8 @@ after  booking ──▶ reminder ──▶ visit      │ ◀ Jan ▶ │ 09:00
 ## How it goes
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/flow-diagram/flow-dark.png">
-  <img src="docs/flow-diagram/flow-light.png" alt="You give the task, what is made and why. The agent reads the facts and draws solutions, now and after. You pick: ok, 2a, or your own words. Rounds go on until nothing is open, and the plan is one screen.">
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/flow-dark.png">
+  <img src="docs/diagrams/flow-light.png" alt="You give the task, what is made and why. The agent reads the facts and draws solutions, now and after. You pick: ok, 2a, or your own words. Rounds go on until nothing is open, and the plan is one screen.">
 </picture>
 
 **A real session, its waits cut:** a todo list gets due dates. `2a` picks another solution, `ok` closes the plan.

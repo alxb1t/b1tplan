@@ -28,7 +28,7 @@ README.md           is it for your work, and how to install it
 - **The README and `docs/` say what `SKILL.md` says**, the reply table in `docs/replies.md` too. Change them in the
   same commit.
 - **A page is one screen**: 40 lines, the README 70; one topic, in one shape: a line, a picture, a table, bullets.
-- **A diagram is ASCII**, at most 76 columns. Only the README's flow is drawn: `docs/flow-diagram`, in Excalidraw.
+- **A diagram is ASCII**, at most 76 columns. The README's two are drawn in Excalidraw: `docs/diagrams`.
 
 ## Checks
 
