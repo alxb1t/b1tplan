@@ -10,7 +10,7 @@ skills/b1tplan/     the skill, in the Agent Skills format (https://agentskills.i
 ├── SKILL.md        the whole instruction
 ├── scripts/        only when a script exists
 ├── references/     setup.md: how `setup` writes a project's file
-└── assets/         project.md: the template of the file a project keeps, `.b1tplan/project.md`
+└── assets/         project.template.md: the template of the file a project keeps, `.b1tplan/project.md`
 docs/               documents for people: one topic a page; index.html is the slides on GitHub Pages
 ├── demo/           the todo list that the README's GIF plans for
 └── gif/            the GIF: a real session, recorded again when a round looks different

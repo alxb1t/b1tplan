@@ -3,7 +3,7 @@ name: b1tplan
 description: Plan a technical task with a person, in short rounds. The person decides what is made and why, from proposals with pictures; the agent gathers the facts and decides how. Use when the user asks for a b1tplan, or for `b1tplan setup`, which writes the project's file.
 license: Apache-2.0
 metadata:
-  version: "0.3.0"
+  version: "0.3.1"
 ---
 
 # b1tplan
@@ -11,7 +11,7 @@ metadata:
 Plan the task with the person until you both hold the same plan. The person owns the **strategy**: what is made,
 and why. You own the **tactics**: how exactly. You change nothing, in the code or in a source.
 
-For the one word `setup`, follow [setup](references/setup.md) and [the template](assets/project.md) instead.
+For the one word `setup`, follow [setup](references/setup.md) and [the template](assets/project.template.md) instead.
 
 ## 1. The subject
 

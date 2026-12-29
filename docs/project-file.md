@@ -18,7 +18,7 @@ where are the facts?         Sources  ─▶ the facts
 **`/b1tplan setup` makes it**: the agent drafts the answers, you correct them, and it [writes the file](setup.md).
 
 - **It is optional, and so is each section.** You can also fill in the
-  [template](../skills/b1tplan/assets/project.md) by hand. Round 1 names the file and what it lacks, or says
+  [template](../skills/b1tplan/assets/project.template.md) by hand. Round 1 names the file and what it lacks, or says
   "no project file".
 - **What is settled is not proposed again.**
 - **A section may be one line** that names a document you already have.

@@ -6,7 +6,7 @@ Create or update `.b1tplan/project.md` in the root of the repository the person 
 ## 1. Read
 
 - The project file, when there is one: then section 5 holds too.
-- [The template](../assets/project.md): its three sections, and the rules in its comments.
+- [The template](../assets/project.template.md): its three sections, and the rules in its comments.
 - The repository: its README, its instructions for agents, its documents, its decision records, its configuration, the
   names in an example environment file. Never open a real one.
 - What this session is connected to: MCP servers, command-line tools, skills.
