@@ -1,12 +1,25 @@
 # b1tplan
 
-**Plan a task with a coding agent, and decide only what matters.** You say what is made and why. The agent finds the
-facts and works out how.
+**See each choice before you make it.** b1tplan plans a task with your coding agent. You say what is made and why. The
+agent finds the facts and draws the solutions, and you pick.
 
 ```
-your task ─▶ facts ─▶ proposals ─▶ "ok" or "1a" ─▶ the plan
-             agent        ▲              │         one screen
-                          └─ next round ─┘
+2. Dated tasks go to the top, and late ones say so
+   now    1 [ ] buy milk
+          2 [ ] send the invoice by friday
+   after  2 [ ] send the invoice   late                  you:  ok
+          1 [ ] buy milk                                       2a
+   A: keep today's order, only add the dates                   your own words
+```
+
+**The picture fits the choice:** the result, as above, a flow, or a screen. A choice with no shape gets none.
+
+```
+a flow                                     a screen
+now    booking ───────────────▶ visit      ┌─────────┬──────────────┐
+after  booking ──▶ reminder ──▶ visit      │ ◀ Jan ▶ │ 09:00  Ana   │
+                                           │ 1 2 3 4 │ 10:30  free  │
+                                           └─────────┴──────────────┘
 ```
 
 | good for your work when | not when |
@@ -14,7 +27,15 @@ your task ─▶ facts ─▶ proposals ─▶ "ok" or "1a" ─▶ the plan
 | you know what you want, but not yet how | the change is one line: just ask for it |
 | a wrong choice is hard to undo | you want to settle every detail yourself |
 | the facts are spread over code, documents and live systems | nobody is there to answer |
-| long lists of questions tire you | you want it built at once: it stops at the plan |
+| you decide faster from a picture than from a page of text | you want it built at once: it stops at the plan |
+
+## How it goes
+
+```
+your task ─▶ facts ─▶ proposals ─▶ "ok" or "1a" ─▶ the plan
+             agent        ▲              │         one screen
+                          └─ next round ─┘
+```
 
 **A real session, its waits cut:** a todo list gets due dates. `2a` picks another solution, `ok` closes the plan.
 
@@ -22,7 +43,7 @@ your task ─▶ facts ─▶ proposals ─▶ "ok" or "1a" ─▶ the plan
 
 **[Step through it at your own pace](https://alxb1t.github.io/b1tplan/)**, one slide at a time.
 
-- **[Proposals](docs/replies.md), not questions:** each has a reason and alternatives with their cost, and a picture when it has a shape.
+- **[Pictures](docs/replies.md), not questions:** each is a solution, with its reason and alternatives with their cost.
 - **[Few decisions](docs/who-decides.md) reach you:** what your users would notice, or what is hard to undo. `show` lists the rest.
 - **It knows your project:** `/b1tplan setup` writes a [file](docs/project-file.md) with its users, decisions and sources.
 - **Planning changes nothing:** it [reads, plans and stops](docs/flow.md).
