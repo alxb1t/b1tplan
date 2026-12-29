@@ -31,11 +31,10 @@ after  booking ──▶ reminder ──▶ visit      │ ◀ Jan ▶ │ 09:00
 
 ## How it goes
 
-```
-your task ─▶ facts ─▶ proposals ─▶ "ok" or "1a" ─▶ the plan
-             agent        ▲              │         one screen
-                          └─ next round ─┘
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/flow-diagram/flow-dark.png">
+  <img src="docs/flow-diagram/flow-light.png" alt="You give the task, what is made and why. The agent reads the facts and draws solutions, now and after. You pick: ok, 2a, or your own words. Rounds go on until nothing is open, and the plan is one screen.">
+</picture>
 
 **A real session, its waits cut:** a todo list gets due dates. `2a` picks another solution, `ok` closes the plan.
 

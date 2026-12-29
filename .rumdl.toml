@@ -2,3 +2,7 @@
 line-length = 120
 # A block with a diagram has no language to name.
 disable = ["MD040"]
+
+[MD033]
+# An image with a dark version: GitHub picks it by the reader's theme.
+allowed-elements = ["picture", "source", "img"]
