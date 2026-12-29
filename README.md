@@ -8,33 +8,19 @@ agent finds the facts and draws the solutions, and you pick.
   <img src="docs/diagrams/choice-light.png" alt="You ask for due dates in a todo list. The agent draws two solutions side by side: 2, late tasks first, and 2a, keep my order. You answer 2a.">
 </picture>
 
-**In your terminal** the same choice is plain text:
-
-```
-2. Dated tasks go to the top, and late ones say so
-   now    1 [ ] buy milk
-          2 [ ] send the invoice by friday
-   after  2 [ ] send the invoice   late                  you:  ok
-          1 [ ] buy milk                                       2a
-   A: keep today's order, only add the dates                   your own words
-```
-
 **The picture fits the choice:** the result, as above, a flow, or a screen. A choice with no shape gets none.
 
-```
-a flow                                     a screen
-now    booking ───────────────▶ visit      ┌─────────┬──────────────┐
-after  booking ──▶ reminder ──▶ visit      │ ◀ Jan ▶ │ 09:00  Ana   │
-                                           │ 1 2 3 4 │ 10:30  free  │
-                                           └─────────┴──────────────┘
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/kinds-dark.png">
+  <img src="docs/diagrams/kinds-light.png" alt="A flow, now and after: a reminder is added between booking and visit. A screen: a calendar beside the visits of the day.">
+</picture>
 
-| good for your work when | not when |
-|---|---|
-| you know what you want, but not yet how | the change is one line: just ask for it |
-| a wrong choice is hard to undo | you want to settle every detail yourself |
-| the facts are spread over code, documents and live systems | nobody is there to answer |
-| you decide faster from a picture than from a page of text | you want it built at once: it stops at the plan |
+In your terminal the pictures are drawn with plain text, as in the recording below.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/diagrams/fit-dark.png">
+  <img src="docs/diagrams/fit-light.png" alt="Good for your work when: you know what, but not yet how; a wrong choice is hard to undo; the facts are in many places; a picture tells you more than text. Not when: it is one line, just ask for it; you want to settle every detail; nobody is there to answer; you want it built at once.">
+</picture>
 
 ## How it goes
 
